@@ -1,0 +1,14 @@
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\bin\Debug\net10.0\MonoProject#1.exe
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\bin\Debug\net10.0\MonoProject#1.deps.json
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\bin\Debug\net10.0\MonoProject#1.runtimeconfig.json
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\bin\Debug\net10.0\MonoProject#1.dll
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\bin\Debug\net10.0\MonoProject#1.pdb
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.AssemblyInfoInputs.cache
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.AssemblyInfo.cs
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.csproj.CoreCompileInputs.cache
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.dll
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\refint\MonoProject#1.dll
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.pdb
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\MonoProject#1.genruntimeconfig.cache
+C:\Users\david\source\repos\MonoProject#1\MonoProject#1\obj\Debug\net10.0\ref\MonoProject#1.dll
